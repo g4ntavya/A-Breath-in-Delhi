@@ -8,19 +8,19 @@ import PackageDescription
 import AppleProductTypes
 
 let package = Package(
-    name: "DelhiAir",
+    name: "A Breath in Delhi",
     platforms: [
         .iOS("26.0")
     ],
     products: [
         .iOSApplication(
-            name: "DelhiAir",
+            name: "A Breath in Delhi",
             targets: ["DelhiAir"],
             bundleIdentifier: "com.delhiair.simulator",
             teamIdentifier: "36PFS9T3US",
             displayVersion: "1.0",
             bundleVersion: "1",
-            appIcon: .placeholder(icon: .cloud),
+            appIcon: .asset("AppIcon"),
             accentColor: .presetColor(.orange),
             supportedDeviceFamilies: [
                 .pad,
