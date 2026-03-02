@@ -18,15 +18,13 @@ The app dives deep into the metrics, giving you a stark comparison against WHO s
 
 Here is a glimpse into the app, taking you from the initial shock value down to the granular breakdown of a day in the smog.
 
-![Welcome Screen](ss/1.png)
-
-![Profile Selection](ss/2.png)
-
-![Main Simulation Dashboard](ss/3.png)
-
-![Exposure Details](ss/4.png)
-
-![Actionable Insights](ss/5.png)
+<div style="display: flex; overflow-x: auto; gap: 16px; padding-bottom: 10px;">
+  <img src="ss/1.png" width="220" alt="Welcome Screen">
+  <img src="ss/2.png" width="220" alt="Profile Selection">
+  <img src="ss/3.png" width="220" alt="Main Simulation Dashboard">
+  <img src="ss/4.png" width="220" alt="Exposure Details">
+  <img src="ss/5.png" width="220" alt="Actionable Insights">
+</div>
 
 ## The Tech
 
