@@ -19,18 +19,20 @@ The app dives deep into the metrics, giving you a stark comparison against WHO s
 Here is a glimpse into the app, taking you from the initial shock value down to the granular breakdown of a day in the smog.
 
 <div style="display: flex; overflow-x: auto; gap: 16px; padding-bottom: 10px;">
-  <img src="ss/1.png" width="220" alt="Welcome Screen">
-  <img src="ss/2.png" width="220" alt="Profile Selection">
-  <img src="ss/3.png" width="220" alt="Main Simulation Dashboard">
-  <img src="ss/4.png" width="220" alt="Exposure Details">
-  <img src="ss/5.png" width="220" alt="Actionable Insights">
+  <img src="ss/1.png" width="240" alt="Welcome Screen">
+  <img src="ss/2.png" width="240" alt="Profile Selection">
+  <img src="ss/3.png" width="240" alt="Main Simulation Dashboard">
+  <img src="ss/4.png" width="240" alt="Exposure Details">
+  <img src="ss/5.png" width="240" alt="Actionable Insights">
 </div>
 
 ## The Tech
 
 For the folks who like looking under the hood:
-*   **Framework:** Built entirely with SwiftUI.
-*   **Design:** Features a dynamic atmospheric background that responds to AQI severity and your breathing intensity, plus a heavy use of custom liquid glass effects.
-*   **Engine:** The core calculations live in a pure Swift `ExposureEngine` that handles interpolation, exertion multipliers, and indoor reduction factors without touching the UI.
+
+*   **Offline First:** The app runs entirely off a local JSON model of a typical Delhi winter AQI curve rather than relying on live APIs, keeping the experience blazing fast and fully self-contained. 
+*   **SwiftUI & Canvas:** Built completely in SwiftUI for a smooth, real-time UI where routine and timeline adjustments reflect instantly. The atmospheric visuals are drawn efficiently using `Canvas` to show air quality changes without heavy performance costs.
+*   **Exposure Algorithm:** The core logic lives in a custom algorithm that calculates your PM2.5 dose on the fly—factoring in the time of day, duration outdoors, commute modes, and your choice of protective gear like masks or indoor air purifiers.
+*   **Sensory Feedback:** I leaned into subtle haptics and system materials to give the actions physical weight, making the grim reality of the simulation feel intentional, grounded, and deeply interactive.
 
 Take a deep breath (preferably through a HEPA filter) and explore the code!
